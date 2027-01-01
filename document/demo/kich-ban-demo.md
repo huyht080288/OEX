@@ -1,6 +1,6 @@
 # Kịch bản demo (khoảng 5 phút)
 
-Video dự phòng: [demo-app.mp4](demo-app.mp4).
+Video dự phòng: [demo-app.mp4](demo-app.mp4), dài 2 phút 11 giây, không có tiếng. Video đi qua phần học sinh và giáo viên, không có bước nhập sai mật khẩu (bước 1), nhắc câu trống (bước 5) và sửa câu hỏi (bước 8).
 
 ## Chuẩn bị
 
