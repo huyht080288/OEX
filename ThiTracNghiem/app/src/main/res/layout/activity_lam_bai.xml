@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nen_man_hinh"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".LamBaiActivity">
+
+    <TextView
+        android:id="@+id/txtTenDe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="@color/chu_dam"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/txtHetGio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/xanh_dam"
+        android:textSize="16sp" />
+
+    <!-- Ẩn cho đến khi tải xong câu hỏi -->
+    <LinearLayout
+        android:id="@+id/khungLamBai"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="invisible">
+
+        <!-- ScrollView: câu hỏi dài thì cuộn được, các nút bên dưới luôn hiện -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtSoCau"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/chu_nhat"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/txtCauHoi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="16dp"
+                    android:textColor="@color/chu_dam"
+                    android:textSize="20sp" />
+
+                <Button
+                    android:id="@+id/btnA"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="A"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+                <Button
+                    android:id="@+id/btnB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="B"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+                <Button
+                    android:id="@+id/btnC"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="C"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+                <Button
+                    android:id="@+id/btnD"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="D"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+                <Button
+                    android:id="@+id/btnE"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="E"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+                <Button
+                    android:id="@+id/btnF"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_dap_an"
+                    android:text="F"
+                    android:textAllCaps="false"
+                    android:textColor="@color/chu_dam"
+                    app:backgroundTint="@null" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCauTruoc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_dap_an"
+                android:onClick="CauTruoc"
+                android:text="Câu trước"
+                android:textAllCaps="false"
+                android:textColor="@color/chu_dam"
+                app:backgroundTint="@null" />
+
+            <Button
+                android:id="@+id/btnCauSau"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_dap_an"
+                android:onClick="CauSau"
+                android:text="Câu sau"
+                android:textAllCaps="false"
+                android:textColor="@color/chu_dam"
+                app:backgroundTint="@null" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnNopBai"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_nut_chinh"
+            android:onClick="NopBai"
+            android:text="Nộp bài"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            app:backgroundTint="@null" />
+
+    </LinearLayout>
+
+</LinearLayout>

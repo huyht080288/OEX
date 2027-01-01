@@ -666,6 +666,30 @@ paths:
                     type: array
                     items: { $ref: '#/components/schemas/MyExamAssignment' }
 
+  /my-lectures:
+    get:
+      tags: [Student Exams]
+      security: [{ bearerAuth: [] }]
+      summary: Lectures of subjects with an assigned exam (Student)
+      responses:
+        '200':
+          description: Lecture list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string }
+                        subjectName: { type: string }
+                        title: { type: string }
+                        content: { type: string }
+
   /attempts/start:
     post:
       tags: [Student Exams]

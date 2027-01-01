@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nen_man_hinh"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".BaiGiangActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bài giảng"
+        android:textColor="@color/chu_dam"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Bấm vào bài giảng để đọc"
+        android:textColor="@color/chu_nhat"
+        android:textSize="14sp" />
+
+    <ListView
+        android:id="@+id/lvBaiGiang"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:divider="#D5DCF0"
+        android:dividerHeight="1dp" />
+
+    <Button
+        android:id="@+id/btnVeDanhSach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_nut_chinh"
+        android:onClick="VeDanhSach"
+        android:text="Về danh sách đề"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nen_man_hinh"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".DanhSachDeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txtXinChao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:textColor="@color/chu_dam"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnBaiGiang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:background="@drawable/bg_dap_an"
+            android:onClick="XemBaiGiang"
+            android:text="Bài giảng"
+            android:textAllCaps="false"
+            android:textColor="@color/chu_dam"
+            app:backgroundTint="@null" />
+
+        <Button
+            android:id="@+id/btnDangXuat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:background="@drawable/bg_dap_an"
+            android:onClick="DangXuat"
+            android:text="Đăng xuất"
+            android:textAllCaps="false"
+            android:textColor="@color/chu_dam"
+            app:backgroundTint="@null" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Bấm vào đề để làm bài, nhấn giữ để xem kết quả"
+        android:textColor="@color/chu_nhat"
+        android:textSize="14sp" />
+
+    <ListView
+        android:id="@+id/lvDeThi"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:divider="#D5DCF0"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>

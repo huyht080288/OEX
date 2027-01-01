@@ -63,9 +63,23 @@ model Subject {
   teacher   User       @relation("TeacherSubjects", fields: [teacherId], references: [id])
   questions Question[]
   exams     Exam[]
+  lectures  Lecture[]
 
   @@unique([teacherId, code])
   @@map("subjects")
+}
+
+model Lecture {
+  id         String @id @default(uuid())
+  subjectId  String @map("subject_id")
+  title      String
+  content    String
+  orderIndex Int    @map("order_index")
+
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@index([subjectId])
+  @@map("lectures")
 }
 
 model Question {

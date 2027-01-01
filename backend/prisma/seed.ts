@@ -308,6 +308,8 @@ async function main() {
       status: AttemptStatus.SUBMITTED,
       score: 2,
       maxScore: 4,
+      startedAt: submittedStarted,
+      expiresAt: new Date(submittedStarted.getTime() + 60 * 60 * 1000),
       submittedAt,
     },
     create: {
@@ -339,7 +341,9 @@ async function main() {
       status: AttemptStatus.EXPIRED,
       score: 1,
       maxScore: 4,
+      startedAt: expiredStarted,
       expiresAt: expiredAt,
+      submittedAt: expiredAt,
     },
     create: {
       id: SEED_ATTEMPT_EXPIRED_ID,
@@ -452,6 +456,8 @@ async function main() {
         status: att.status,
         score: att.score,
         maxScore: att.maxScore,
+        startedAt,
+        expiresAt: expires,
         submittedAt: isDone ? expires : null,
       },
       create: {

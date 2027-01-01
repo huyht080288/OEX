@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "demo": "prisma migrate deploy && prisma db seed && tsx prisma/nap-demo.ts",
+    "predev": "npm run demo",
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",

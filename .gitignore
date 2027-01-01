@@ -35,3 +35,22 @@ frontend/dist/
 # Prisma
 backend/prisma/*.db
 backend/prisma/*.db-journal
+
+# Android
+.gradle/
+local.properties
+ThiTracNghiem/build/
+ThiTracNghiem/app/build/
+*.iml
+*.apk
+
+# Không cần cho source
+.agents/
+.cursor/
+Ref/
+skills-lock.json
+docs/_nhom11_out_unpacked/
+docs/_nhom11_unpacked/
+*.tsbuildinfo
+backendpy/
+*.zip
