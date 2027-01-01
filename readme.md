@@ -13,6 +13,7 @@ Hệ thống thi trắc nghiệm trực tuyến: giáo viên tạo ngân hàng c
 | **Frontend coverage** | `http://localhost:5001/testcoverage.html` |
 | **Trạng thái v1** | Hoàn thiện — **86 API tests** pass |
 
+**Ứng dụng Android (`ThiTracNghiem`), báo cáo, slide, demo, hướng dẫn:** [`document`](document/README.md)  
 **Tài liệu thiết kế:** [`docs/OEX_DetailedDesign_V2.md`](docs/OEX_DetailedDesign_V2.md)  
 **OpenAPI spec:** [`docs/api/openapi.yaml`](docs/api/openapi.yaml)  
 **Deploy production:** [`docs/DEPLOY.md`](docs/DEPLOY.md)  

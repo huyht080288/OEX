@@ -1,5 +1,7 @@
 # Hệ thống thi trắc nghiệm: ứng dụng Android và backend
 
+Các thư mục dưới đây tính từ thư mục gốc của source.
+
 | Thư mục | Nội dung |
 | --- | --- |
 | `ThiTracNghiem` | Ứng dụng Android (Java) |
